@@ -1,0 +1,76 @@
+/* <<<<<<<< MOBILE DEVICE >>>>>>>>>. */
+.tab-list-item-container {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  list-style-type: none;
+  margin-right: 20px;
+}
+.tab-button {
+  border: none;
+  background-color: transparent;
+  font-family: 'roboto';
+  color: #7b8794;
+  font-size: 15px;
+  font-weight: 500;
+  outline: none;
+  cursor: pointer;
+}
+.active-tab-button {
+  color: #2563eb;
+  margin-bottom: 4px;
+}
+.tab-line {
+  width: 100%;
+  height: 2px;
+  background-color: #7b8794;
+  opacity: 0.15;
+  border: none;
+  margin-top: 6px;
+}
+.active-tab-line {
+  opacity: 1;
+  background-color: #2563eb;
+}
+
+/* <<<<<<<< DESCKTOP DEVICES >>>>>>  */
+@media screen and (min-width: 768px) {
+  /* Write your CSS here */
+  .tab-list-item-container {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    margin-right: 25px;
+  }
+  .tab-button {
+    border: none;
+    background-color: transparent;
+    font-family: 'roboto';
+    color: #7b8794;
+    font-size: 20px;
+    font-weight: 500;
+    outline: none;
+    cursor: pointer;
+  }
+  .active-tab-button {
+    color: #2563eb;
+    margin-bottom: 6px;
+  }
+  .tab-line {
+    width: 100%;
+    height: 2px;
+    background-color: #7b8794;
+    opacity: 0.15;
+    border: none;
+    margin-top: 10px;
+  }
+  .active-tab-line {
+    opacity: 1;
+    background-color: #2563eb;
+  }
+}

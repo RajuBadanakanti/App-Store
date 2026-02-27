@@ -1,0 +1,66 @@
+/* <<<<<<<< MOBILE DEVICE >>>>>>>>>> */
+.app-list-item-container {
+  width: 110px;
+  list-style-type: none;
+  background-color: #ffffff;
+  border: 0px solid;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 26px;
+  padding-bottom: 26px;
+  padding-left: 36px;
+  padding-right: 36px;
+  margin-top: 24px;
+  margin-right: 14px;
+  text-align: center;
+}
+.app-name {
+  font-family: 'Bree Serif';
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin-top: 15px;
+}
+.app-item-img {
+  height: 50px;
+  width: 50px;
+}
+
+/* <<<<<<<<<<<<< DESCKTOP DEVICE >>>>>>>>>> */
+
+@media screen and (min-width: 768px) {
+  .app-list-item-container {
+    width: 200px;
+    list-style-type: none;
+    background-color: #ffffff;
+    border: 0px solid;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 25px;
+    padding-bottom: 30px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 25px;
+    margin-right: 20px;
+    text-align: center;
+  }
+  .app-name {
+    font-family: 'Bree Serif';
+    color: #1e293b;
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin-top: 20px;
+  }
+  .app-item-img {
+    height: 100px;
+    width: 100px;
+  }
+}
